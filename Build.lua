@@ -14,10 +14,10 @@ OutputDir = "%{cfg.buildcfg}"
 group "deps"
   include "lib/Build-imgui.lua"
   include "lib/Build-glfw.lua"
-
+  include "lib/Build-glad.lua"
 
 group "core"
-	include "core/Build-Core.lua"
+	-- include "core/Build-Core.lua"
 
 group "app"
   include "app/Build-App.lua"

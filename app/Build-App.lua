@@ -13,6 +13,7 @@ project "app"
       "../lib/imgui",
       "../lib/imgui/backends",
       "../lib/glfw/include",
+      "../lib/glad/include",
 
 	  -- Include Core
 	  "../core/source"
@@ -20,10 +21,11 @@ project "app"
 
    links
    {
-      "GL",
+    --   "GL",
       "ImGui",
       "GLFW",
-      "core"
+      "glad",
+    --   "core" 
    }
 
    targetdir ("../binaries/" .. OutputDir .. "/%{prj.name}")
@@ -32,6 +34,7 @@ project "app"
    filter "system:windows"
        systemversion "latest"
        defines { "WINDOWS" }
+       links{"opengl32.lib"}
 
    filter "configurations:debug"
        defines { "DEBUG" }

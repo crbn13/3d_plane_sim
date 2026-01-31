@@ -8,7 +8,8 @@ project "ImGui"
 
   includedirs
   {
-    "imgui"
+    "imgui",
+	"glfw/include"
   }
 
 	files
