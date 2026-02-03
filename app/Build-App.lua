@@ -35,6 +35,9 @@ project "app"
        systemversion "latest"
        defines { "WINDOWS" }
        links{"opengl32.lib"}
+   filter "system:linux"
+       systemversion "latest"
+       links{"GL"}
 
    filter "configurations:debug"
        defines { "DEBUG" }
