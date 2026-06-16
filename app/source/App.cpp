@@ -176,7 +176,9 @@ int main(int, char**)
         ImGui_ImplOpenGL3_NewFrame();
         ImGui_ImplGlfw_NewFrame();
         ImGui::NewFrame();
-
+        auto* imgui_drawlist = ImGui::GetBackgroundDrawList();
+        imgui_drawlist->AddCircleFilled({200, 200 }, 433, ImGui::GetColorU32({255, 255, 0, 255}));
+        
         // Rendering
         ImGui::Render();
         int display_w, display_h;
